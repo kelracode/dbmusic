@@ -2,8 +2,9 @@
   "version": 1,
   "tracks": {},
   "blocked": [
-    "gemi2"
+    "gemi2",
+    "gemi3"
   ],
   "languages": {},
-  "updated_at": "2026-12-17T18:47:37.299882663Z"
+  "updated_at": "2026-12-17T18:47:54.784078007Z"
 }

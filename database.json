@@ -1,6 +1,14 @@
 {
   "version": 1,
   "tracks": {
+    "93YDqv3KBUs": {
+      "id": "93YDqv3KBUs",
+      "title": "Yovie Widianto, Tiara Andini - Tanpa Cinta (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=93YDqv3KBUs",
+      "platform": "youtube",
+      "duration": 288,
+      "cached_at": "2026-12-17T20:52:08.241794685Z"
+    },
     "MskmgDTMCBw": {
       "id": "MskmgDTMCBw",
       "title": "Busss Ambatukam Sound Effect",
@@ -34,5 +42,5 @@
     "dsah"
   ],
   "languages": {},
-  "updated_at": "2026-12-17T20:51:41.992478487Z"
+  "updated_at": "2026-12-17T20:52:08.24179997Z"
 }

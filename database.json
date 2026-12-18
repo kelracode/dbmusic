@@ -137,6 +137,14 @@
       "duration": 284,
       "cached_at": "2026-12-18T05:55:46.339831992Z"
     },
+    "fKRtnMYMW08": {
+      "id": "fKRtnMYMW08",
+      "title": "KOMANG - RAIM LAODE LYRIC OFFICIAL",
+      "url": "https://www.youtube.com/watch?v=fKRtnMYMW08",
+      "platform": "youtube",
+      "duration": 239,
+      "cached_at": "2026-12-18T16:09:06.636072927Z"
+    },
     "m2gzAay1uD8": {
       "id": "m2gzAay1uD8",
       "title": "Miguel - Sure Thing (Lyrics)",
@@ -196,5 +204,5 @@
     "baon"
   ],
   "languages": {},
-  "updated_at": "2026-12-18T16:04:36.464506533Z"
+  "updated_at": "2026-12-18T16:09:06.636078308Z"
 }

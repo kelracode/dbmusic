@@ -217,6 +217,14 @@
       "duration": 282,
       "cached_at": "2026-12-18T15:41:14.781281689Z"
     },
+    "qnD1hwjR3WU": {
+      "id": "qnD1hwjR3WU",
+      "title": "Justin Bieber - Confident (Audio) ft. Chance The Rapper",
+      "url": "https://www.youtube.com/watch?v=qnD1hwjR3WU",
+      "platform": "youtube",
+      "duration": 250,
+      "cached_at": "2026-12-18T17:22:37.062125966Z"
+    },
     "wHr45iW1AC8": {
       "id": "wHr45iW1AC8",
       "title": "Seventeen - Menemukanmu (Official Music Video)",
@@ -252,5 +260,5 @@
     "baon"
   ],
   "languages": {},
-  "updated_at": "2026-12-18T17:19:35.628954994Z"
+  "updated_at": "2026-12-18T17:22:37.062132305Z"
 }

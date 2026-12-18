@@ -25,6 +25,14 @@
       "duration": 255,
       "cached_at": "2026-12-18T05:47:19.216286169Z"
     },
+    "5TUUg9mU_V0": {
+      "id": "5TUUg9mU_V0",
+      "title": "Idgitaf - Takut (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=5TUUg9mU_V0",
+      "platform": "youtube",
+      "duration": 310,
+      "cached_at": "2026-12-18T16:26:45.403548969Z"
+    },
     "8mbtlE77Sb4": {
       "id": "8mbtlE77Sb4",
       "title": "BOBOIBOY GALAXY - BOBOIBOY GENTAR - FULL EPS 1-4 - NO ADS - KARTUN EDTZ",
@@ -228,5 +236,5 @@
     "baon"
   ],
   "languages": {},
-  "updated_at": "2026-12-18T16:25:56.446462314Z"
+  "updated_at": "2026-12-18T16:26:45.403555545Z"
 }

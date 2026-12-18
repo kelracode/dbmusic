@@ -161,6 +161,14 @@
       "duration": 607,
       "cached_at": "2026-12-18T16:25:56.446453769Z"
     },
+    "euCqAq6BRa4": {
+      "id": "euCqAq6BRa4",
+      "title": "DJ Snake - Let Me Love You (Official Music Video) ft. Justin Bieber",
+      "url": "https://www.youtube.com/watch?v=euCqAq6BRa4",
+      "platform": "youtube",
+      "duration": 206,
+      "cached_at": "2026-12-18T17:19:35.628948452Z"
+    },
     "evR-xFpOdc4": {
       "id": "evR-xFpOdc4",
       "title": "BoBoiBoy Fusion VS Retak'ka",
@@ -244,5 +252,5 @@
     "baon"
   ],
   "languages": {},
-  "updated_at": "2026-12-18T16:35:00.930084232Z"
+  "updated_at": "2026-12-18T17:19:35.628954994Z"
 }

@@ -289,6 +289,14 @@
       "duration": 250,
       "cached_at": "2026-12-18T17:22:37.062125966Z"
     },
+    "vMGpBAOD2CI": {
+      "id": "vMGpBAOD2CI",
+      "title": "Drake - Trust Issues",
+      "url": "https://www.youtube.com/watch?v=vMGpBAOD2CI",
+      "platform": "youtube",
+      "duration": 281,
+      "cached_at": "2026-12-19T16:00:04.719059882Z"
+    },
     "wHr45iW1AC8": {
       "id": "wHr45iW1AC8",
       "title": "Seventeen - Menemukanmu (Official Music Video)",
@@ -349,5 +357,5 @@
     "bhaon chikadap"
   ],
   "languages": {},
-  "updated_at": "2026-12-19T15:49:50.463704593Z"
+  "updated_at": "2026-12-19T16:00:04.719066207Z"
 }

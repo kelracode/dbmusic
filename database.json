@@ -297,6 +297,14 @@
       "duration": 268,
       "cached_at": "2026-12-19T16:00:46.5962572Z"
     },
+    "uu7j_xljCRY": {
+      "id": "uu7j_xljCRY",
+      "title": "John Denver - Take Me Home, Country Roads (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=uu7j_xljCRY",
+      "platform": "youtube",
+      "duration": 190,
+      "cached_at": "2026-12-19T16:05:36.382031861Z"
+    },
     "vMGpBAOD2CI": {
       "id": "vMGpBAOD2CI",
       "title": "Drake - Trust Issues",
@@ -365,5 +373,5 @@
     "bhaon chikadap"
   ],
   "languages": {},
-  "updated_at": "2026-12-19T16:00:46.596262264Z"
+  "updated_at": "2026-12-19T16:05:36.382038576Z"
 }

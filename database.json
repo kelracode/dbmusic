@@ -161,6 +161,14 @@
       "duration": 8,
       "cached_at": "2026-12-17T20:51:41.992473216Z"
     },
+    "OEjl0eHY1w8": {
+      "id": "OEjl0eHY1w8",
+      "title": "Aku Milikmu - Dewa 19 (Lyrics Video)",
+      "url": "https://www.youtube.com/watch?v=OEjl0eHY1w8",
+      "platform": "youtube",
+      "duration": 333,
+      "cached_at": "2026-12-20T18:09:47.988367224Z"
+    },
     "RB-RcX5DS5A": {
       "id": "RB-RcX5DS5A",
       "title": "Coldplay - The Scientist (Official 4K Video)",
@@ -437,5 +445,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T18:00:05.999554238Z"
+  "updated_at": "2026-12-20T18:09:47.988373171Z"
 }

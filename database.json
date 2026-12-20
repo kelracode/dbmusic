@@ -177,6 +177,14 @@
       "duration": 8,
       "cached_at": "2026-12-17T20:51:41.992473216Z"
     },
+    "NZc__Hhi4L8": {
+      "id": "NZc__Hhi4L8",
+      "title": "Rex Orange County - Television / So Far So Good (Official Audio)",
+      "url": "https://www.youtube.com/watch?v=NZc__Hhi4L8",
+      "platform": "youtube",
+      "duration": 263,
+      "cached_at": "2026-12-20T19:53:37.496193367Z"
+    },
     "OEjl0eHY1w8": {
       "id": "OEjl0eHY1w8",
       "title": "Aku Milikmu - Dewa 19 (Lyrics Video)",
@@ -469,5 +477,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T19:30:14.669371131Z"
+  "updated_at": "2026-12-20T19:53:37.496198806Z"
 }

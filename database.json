@@ -169,6 +169,14 @@
       "duration": 206,
       "cached_at": "2026-12-18T06:01:38.193354731Z"
     },
+    "MoN9ql6Yymw": {
+      "id": "MoN9ql6Yymw",
+      "title": "David Kushner - Daylight (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=MoN9ql6Yymw",
+      "platform": "youtube",
+      "duration": 230,
+      "cached_at": "2026-12-20T20:07:38.075615362Z"
+    },
     "MskmgDTMCBw": {
       "id": "MskmgDTMCBw",
       "title": "Busss Ambatukam Sound Effect",
@@ -485,5 +493,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T20:02:35.094395328Z"
+  "updated_at": "2026-12-20T20:07:38.075621953Z"
 }

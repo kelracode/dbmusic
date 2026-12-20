@@ -353,6 +353,14 @@
       "duration": 293,
       "cached_at": "2026-12-18T16:20:35.087311961Z"
     },
+    "lY2yjAdbvdQ": {
+      "id": "lY2yjAdbvdQ",
+      "title": "Shawn Mendes - Treat You Better",
+      "url": "https://www.youtube.com/watch?v=lY2yjAdbvdQ",
+      "platform": "youtube",
+      "duration": 257,
+      "cached_at": "2026-12-20T20:30:37.937219724Z"
+    },
     "m2gzAay1uD8": {
       "id": "m2gzAay1uD8",
       "title": "Miguel - Sure Thing (Lyrics)",
@@ -501,5 +509,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T20:26:05.300130633Z"
+  "updated_at": "2026-12-20T20:30:37.937225966Z"
 }

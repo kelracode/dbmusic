@@ -379,7 +379,6 @@
     }
   },
   "blocked": [
-    "gemi2",
     "gemi3",
     "kuntilanak",
     "desah",
@@ -389,5 +388,5 @@
     "bhaon chikadap"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T12:36:36.073267818Z"
+  "updated_at": "2026-12-20T13:09:20.456471493Z"
 }

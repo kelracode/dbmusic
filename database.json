@@ -432,6 +432,14 @@
       "platform": "youtube",
       "duration": 7752,
       "cached_at": "2026-12-17T18:51:56.200447945Z"
+    },
+    "zhGhKOzHjdk": {
+      "id": "zhGhKOzHjdk",
+      "title": "[SPECIAL COLLABORATION] For Revenge ft. eńau - Serana x Sesi Potret Live at JNS Fest 2026",
+      "url": "https://www.youtube.com/watch?v=zhGhKOzHjdk",
+      "platform": "youtube",
+      "duration": 345,
+      "cached_at": "2026-12-20T18:12:24.95415435Z"
     }
   },
   "blocked": [
@@ -445,5 +453,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T18:09:47.988373171Z"
+  "updated_at": "2026-12-20T18:12:24.954162257Z"
 }

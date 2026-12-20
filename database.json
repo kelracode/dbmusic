@@ -289,6 +289,14 @@
       "duration": 184,
       "cached_at": "2026-12-18T05:46:05.531334405Z"
     },
+    "azJEhTZM70s": {
+      "id": "azJEhTZM70s",
+      "title": "Keenan Te - Mine (Lyric Video)",
+      "url": "https://www.youtube.com/watch?v=azJEhTZM70s",
+      "platform": "youtube",
+      "duration": 205,
+      "cached_at": "2026-12-20T21:21:51.152144865Z"
+    },
     "bx6IPdHxGlI": {
       "id": "bx6IPdHxGlI",
       "title": "Andra and The Backbone - Sempurna (lyrics)",
@@ -517,5 +525,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T20:53:06.267560878Z"
+  "updated_at": "2026-12-20T21:21:51.152150246Z"
 }

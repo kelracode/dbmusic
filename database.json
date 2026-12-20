@@ -33,6 +33,14 @@
       "duration": 103,
       "cached_at": "2026-12-20T13:22:36.319156852Z"
     },
+    "3XqqkrJENB4": {
+      "id": "3XqqkrJENB4",
+      "title": "Cry - Cigarettes After Sex",
+      "url": "https://www.youtube.com/watch?v=3XqqkrJENB4",
+      "platform": "youtube",
+      "duration": 257,
+      "cached_at": "2026-12-20T20:53:06.267555088Z"
+    },
     "5TUUg9mU_V0": {
       "id": "5TUUg9mU_V0",
       "title": "Idgitaf - Takut (Official Music Video)",
@@ -509,5 +517,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-20T20:30:37.937225966Z"
+  "updated_at": "2026-12-20T20:53:06.267560878Z"
 }

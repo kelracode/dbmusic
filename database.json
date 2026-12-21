@@ -265,6 +265,14 @@
       "duration": 231,
       "cached_at": "2026-12-17T20:50:59.264420649Z"
     },
+    "YGQUItKzJqk": {
+      "id": "YGQUItKzJqk",
+      "title": "SIENNA SPIRO - The Visitor (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=YGQUItKzJqk",
+      "platform": "youtube",
+      "duration": 227,
+      "cached_at": "2026-12-21T09:31:16.46342597Z"
+    },
     "YLiRgeU7fQw": {
       "id": "YLiRgeU7fQw",
       "title": "Yovie \u0026 Nuno - Tanpa Cinta (Video Clip)",
@@ -549,5 +557,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-21T09:29:03.08686125Z"
+  "updated_at": "2026-12-21T09:31:16.463432441Z"
 }

@@ -497,6 +497,14 @@
       "duration": 190,
       "cached_at": "2026-12-19T16:06:37.77168231Z"
     },
+    "v5UvS_Lc5Aw": {
+      "id": "v5UvS_Lc5Aw",
+      "title": "Justin Bieber - Right Here ft. Drake (Official Audio) ft. Drake",
+      "url": "https://www.youtube.com/watch?v=v5UvS_Lc5Aw",
+      "platform": "youtube",
+      "duration": 206,
+      "cached_at": "2026-12-21T16:22:38.201948452Z"
+    },
     "vMGpBAOD2CI": {
       "id": "vMGpBAOD2CI",
       "title": "Drake - Trust Issues",
@@ -589,5 +597,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-21T15:49:56.296338641Z"
+  "updated_at": "2026-12-21T16:22:38.201954977Z"
 }

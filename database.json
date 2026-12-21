@@ -113,6 +113,14 @@
       "duration": 147,
       "cached_at": "2026-12-20T12:36:36.073261133Z"
     },
+    "Ee_uujKuJMI": {
+      "id": "Ee_uujKuJMI",
+      "title": "Green Day - American Idiot [Official Music Video] [4K Upgrade]",
+      "url": "https://www.youtube.com/watch?v=Ee_uujKuJMI",
+      "platform": "youtube",
+      "duration": 182,
+      "cached_at": "2026-12-21T09:34:47.151878802Z"
+    },
     "FMbenLUqC0E": {
       "id": "FMbenLUqC0E",
       "title": "Bleachers - Merry Christmas, Please Don't Call (Lyrics)",
@@ -565,5 +573,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-21T09:33:56.833079879Z"
+  "updated_at": "2026-12-21T09:34:47.151885114Z"
 }

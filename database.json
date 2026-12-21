@@ -465,6 +465,14 @@
       "duration": 281,
       "cached_at": "2026-12-19T16:00:04.719059882Z"
     },
+    "va07YNwFcOw": {
+      "id": "va07YNwFcOw",
+      "title": "Glenn Fredly - Januari (Official Lyric Video)",
+      "url": "https://www.youtube.com/watch?v=va07YNwFcOw",
+      "platform": "youtube",
+      "duration": 227,
+      "cached_at": "2026-12-21T09:29:03.086856311Z"
+    },
     "wHr45iW1AC8": {
       "id": "wHr45iW1AC8",
       "title": "Seventeen - Menemukanmu (Official Music Video)",
@@ -541,5 +549,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-21T09:28:21.611358885Z"
+  "updated_at": "2026-12-21T09:29:03.08686125Z"
 }

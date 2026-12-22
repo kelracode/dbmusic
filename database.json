@@ -433,6 +433,14 @@
       "duration": 293,
       "cached_at": "2026-12-18T16:20:35.087311961Z"
     },
+    "kv2WIY8RLQQ": {
+      "id": "kv2WIY8RLQQ",
+      "title": "Sal Priadi - Gala bunga matahari | Lirik Lagu",
+      "url": "https://www.youtube.com/watch?v=kv2WIY8RLQQ",
+      "platform": "youtube",
+      "duration": 211,
+      "cached_at": "2026-12-22T16:19:39.267537073Z"
+    },
     "l0qOQs49c7s": {
       "id": "l0qOQs49c7s",
       "title": "Firasat",
@@ -637,5 +645,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-22T14:25:36.622646971Z"
+  "updated_at": "2026-12-22T16:19:39.267543128Z"
 }

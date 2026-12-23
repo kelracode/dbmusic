@@ -233,6 +233,14 @@
       "duration": 1486,
       "cached_at": "2026-12-19T16:46:20.741509486Z"
     },
+    "LHeymu2NSzo": {
+      "id": "LHeymu2NSzo",
+      "title": "LANY - Stuck (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=LHeymu2NSzo",
+      "platform": "youtube",
+      "duration": 184,
+      "cached_at": "2026-12-23T16:31:39.773101264Z"
+    },
     "Lge1lDVgOvA": {
       "id": "Lge1lDVgOvA",
       "title": "Song Gustixa Full Album | Lo-Fi Remix (Among US Special)",
@@ -757,5 +765,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T16:19:44.945024645Z"
+  "updated_at": "2026-12-23T16:31:39.773109182Z"
 }

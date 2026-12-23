@@ -729,6 +729,14 @@
       "duration": 259,
       "cached_at": "2026-12-17T21:10:56.971951948Z"
     },
+    "xVDgcLUeTis": {
+      "id": "xVDgcLUeTis",
+      "title": "Ariana Grande - We Can’t Be Friends (Lyrics)",
+      "url": "https://www.youtube.com/watch?v=xVDgcLUeTis",
+      "platform": "youtube",
+      "duration": 230,
+      "cached_at": "2026-12-23T17:22:21.204015243Z"
+    },
     "xY6oVCZvZ7o": {
       "id": "xY6oVCZvZ7o",
       "title": "Sheila On 7 - Tunggu Aku Di Jakarta (Official Audio)",
@@ -821,5 +829,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T17:18:09.851267558Z"
+  "updated_at": "2026-12-23T17:22:21.204021408Z"
 }

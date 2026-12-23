@@ -57,6 +57,14 @@
       "duration": 310,
       "cached_at": "2026-12-18T16:26:45.403548969Z"
     },
+    "60ItHLz5WEA": {
+      "id": "60ItHLz5WEA",
+      "title": "Alan Walker - Faded",
+      "url": "https://www.youtube.com/watch?v=60ItHLz5WEA",
+      "platform": "youtube",
+      "duration": 213,
+      "cached_at": "2026-12-23T01:51:20.916518792Z"
+    },
     "7DztpP-hXH0": {
       "id": "7DztpP-hXH0",
       "title": "Abadi Saklawase - LAVORA Ft Ervinsof (Official Music Video) || Yo mung siji atiku cukup nggo kowe",
@@ -669,5 +677,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-22T19:23:33.501268669Z"
+  "updated_at": "2026-12-23T01:51:20.91652603Z"
 }

@@ -49,6 +49,14 @@
       "duration": 257,
       "cached_at": "2026-12-20T20:53:06.267555088Z"
     },
+    "4D235tGlIq0": {
+      "id": "4D235tGlIq0",
+      "title": "THE BEST BREAKBEAT - STADIUM JAKARTA",
+      "url": "https://www.youtube.com/watch?v=4D235tGlIq0",
+      "platform": "youtube",
+      "duration": 5323,
+      "cached_at": "2026-12-23T04:15:32.491441896Z"
+    },
     "5TUUg9mU_V0": {
       "id": "5TUUg9mU_V0",
       "title": "Idgitaf - Takut (Official Music Video)",
@@ -693,5 +701,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T03:04:11.562738497Z"
+  "updated_at": "2026-12-23T04:15:32.491448089Z"
 }

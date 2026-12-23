@@ -665,6 +665,14 @@
       "duration": 215,
       "cached_at": "2026-12-23T01:55:31.701219991Z"
     },
+    "tGv7CUutzqU": {
+      "id": "tGv7CUutzqU",
+      "title": "The 1975 - About You (Official)",
+      "url": "https://www.youtube.com/watch?v=tGv7CUutzqU",
+      "platform": "youtube",
+      "duration": 327,
+      "cached_at": "2026-12-23T17:50:41.05413076Z"
+    },
     "tQQO1cVMqA0": {
       "id": "tQQO1cVMqA0",
       "title": "Lagu pop Indonesia terbaru 2019 dan hits yang enak di dengar",
@@ -837,5 +845,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T17:42:34.470397638Z"
+  "updated_at": "2026-12-23T17:50:41.054137676Z"
 }

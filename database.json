@@ -433,6 +433,14 @@
       "duration": 284,
       "cached_at": "2026-12-18T05:55:46.339831992Z"
     },
+    "deJaOTJCecE": {
+      "id": "deJaOTJCecE",
+      "title": "Ari Reda - Aku Ingin | Sounds From The Corner Live #52",
+      "url": "https://www.youtube.com/watch?v=deJaOTJCecE",
+      "platform": "youtube",
+      "duration": 270,
+      "cached_at": "2026-12-23T14:00:25.346372215Z"
+    },
     "eQCkdHbdH_8": {
       "id": "eQCkdHbdH_8",
       "title": "KUIS KEMERDEKAAN INDONESIA | Quiz 17 Agustus | Cerdas Cermat | CC22",
@@ -725,5 +733,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T13:03:56.179449127Z"
+  "updated_at": "2026-12-23T14:00:25.346378296Z"
 }

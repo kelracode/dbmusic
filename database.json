@@ -816,6 +816,14 @@
       "platform": "youtube",
       "duration": 345,
       "cached_at": "2026-12-20T18:12:24.95415435Z"
+    },
+    "zis5lBkU-pA": {
+      "id": "zis5lBkU-pA",
+      "title": "Neck Deep - December (Terjemahan Indonesia)",
+      "url": "https://www.youtube.com/watch?v=zis5lBkU-pA",
+      "platform": "youtube",
+      "duration": 220,
+      "cached_at": "2026-12-23T17:42:34.470392207Z"
     }
   },
   "blocked": [
@@ -829,5 +837,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T17:31:50.025791296Z"
+  "updated_at": "2026-12-23T17:42:34.470397638Z"
 }

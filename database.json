@@ -177,6 +177,14 @@
       "duration": 147,
       "cached_at": "2026-12-20T12:36:36.073261133Z"
     },
+    "Eakt1tkxIXc": {
+      "id": "Eakt1tkxIXc",
+      "title": "Loose",
+      "url": "https://www.youtube.com/watch?v=Eakt1tkxIXc",
+      "platform": "youtube",
+      "duration": 186,
+      "cached_at": "2026-12-23T16:50:14.376031751Z"
+    },
     "Ee_uujKuJMI": {
       "id": "Ee_uujKuJMI",
       "title": "Green Day - American Idiot [Official Music Video] [4K Upgrade]",
@@ -789,5 +797,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T16:48:37.817954481Z"
+  "updated_at": "2026-12-23T16:50:14.376041757Z"
 }

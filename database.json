@@ -561,6 +561,14 @@
       "duration": 248,
       "cached_at": "2026-12-21T09:28:21.611351931Z"
     },
+    "lKdwK8C8sRc": {
+      "id": "lKdwK8C8sRc",
+      "title": "Aftershine ft. Restianade - Kalah (Official Music Video)",
+      "url": "https://www.youtube.com/watch?v=lKdwK8C8sRc",
+      "platform": "youtube",
+      "duration": 512,
+      "cached_at": "2026-12-23T16:48:37.817942453Z"
+    },
     "lY2yjAdbvdQ": {
       "id": "lY2yjAdbvdQ",
       "title": "Shawn Mendes - Treat You Better",
@@ -781,5 +789,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T16:48:11.461043018Z"
+  "updated_at": "2026-12-23T16:48:37.817954481Z"
 }

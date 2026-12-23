@@ -353,6 +353,14 @@
       "duration": 263,
       "cached_at": "2026-12-20T20:02:35.092100479Z"
     },
+    "QUwxKWT6m7U": {
+      "id": "QUwxKWT6m7U",
+      "title": "Taylor Swift - Back To December",
+      "url": "https://www.youtube.com/watch?v=QUwxKWT6m7U",
+      "platform": "youtube",
+      "duration": 304,
+      "cached_at": "2026-12-23T18:09:42.624247218Z"
+    },
     "RB-RcX5DS5A": {
       "id": "RB-RcX5DS5A",
       "title": "Coldplay - The Scientist (Official 4K Video)",
@@ -869,5 +877,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-23T17:58:28.600429003Z"
+  "updated_at": "2026-12-23T18:09:42.624254195Z"
 }

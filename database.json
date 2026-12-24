@@ -9,6 +9,14 @@
       "duration": 483,
       "cached_at": "2026-12-18T05:48:54.824538802Z"
     },
+    "0sFp7HrjXjc": {
+      "id": "0sFp7HrjXjc",
+      "title": "EXIST-mencari alasan(lirik)",
+      "url": "https://www.youtube.com/watch?v=0sFp7HrjXjc",
+      "platform": "youtube",
+      "duration": 325,
+      "cached_at": "2026-12-24T15:40:33.865041492Z"
+    },
     "173tZuk_2lY": {
       "id": "173tZuk_2lY",
       "title": "Bunga Citra Lestari - Kecewa | Official Lyric Video",
@@ -933,5 +941,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-24T14:38:46.915408214Z"
+  "updated_at": "2026-12-24T15:40:33.865049659Z"
 }

@@ -73,6 +73,14 @@
       "duration": 5323,
       "cached_at": "2026-12-23T04:15:32.491441896Z"
     },
+    "4ZLBcD5MD9c": {
+      "id": "4ZLBcD5MD9c",
+      "title": "Virgoun - Surat Cinta Untuk Starla (Lirik Lagu)",
+      "url": "https://www.youtube.com/watch?v=4ZLBcD5MD9c",
+      "platform": "youtube",
+      "duration": 274,
+      "cached_at": "2026-12-24T16:45:53.286242541Z"
+    },
     "5TUUg9mU_V0": {
       "id": "5TUUg9mU_V0",
       "title": "Idgitaf - Takut (Official Music Video)",
@@ -949,5 +957,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-24T16:45:04.823737022Z"
+  "updated_at": "2026-12-24T16:45:53.286251843Z"
 }

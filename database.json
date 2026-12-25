@@ -89,6 +89,14 @@
       "duration": 310,
       "cached_at": "2026-12-18T16:26:45.403548969Z"
     },
+    "5iXDhFbBAEw": {
+      "id": "5iXDhFbBAEw",
+      "title": "Tresno liyane - NorthSle (Lirik lagu)pengarepku kowe oleh penggantiku",
+      "url": "https://www.youtube.com/watch?v=5iXDhFbBAEw",
+      "platform": "youtube",
+      "duration": 280,
+      "cached_at": "2026-12-25T00:13:59.632009123Z"
+    },
     "60ItHLz5WEA": {
       "id": "60ItHLz5WEA",
       "title": "Alan Walker - Faded",
@@ -965,5 +973,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-24T16:48:06.955432847Z"
+  "updated_at": "2026-12-25T00:13:59.632016031Z"
 }

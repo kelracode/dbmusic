@@ -385,6 +385,14 @@
       "duration": 263,
       "cached_at": "2026-12-20T20:02:35.092100479Z"
     },
+    "Pp2p4WABjos": {
+      "id": "Pp2p4WABjos",
+      "title": "Kokoronashi - Gumi (lirik + terjemahan Indonesia)",
+      "url": "https://www.youtube.com/watch?v=Pp2p4WABjos",
+      "platform": "youtube",
+      "duration": 273,
+      "cached_at": "2026-12-25T07:25:19.157746829Z"
+    },
     "QUwxKWT6m7U": {
       "id": "QUwxKWT6m7U",
       "title": "Taylor Swift - Back To December",
@@ -989,5 +997,5 @@
     "gemi2"
   ],
   "languages": {},
-  "updated_at": "2026-12-25T07:24:07.855150326Z"
+  "updated_at": "2026-12-25T07:25:19.15775438Z"
 }
